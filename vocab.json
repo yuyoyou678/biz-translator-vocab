@@ -1,6 +1,6 @@
 {
- "version": 2026112702,
- "updatedAt": "2026-11-27",
+ "version": 2026112801,
+ "updatedAt": "2026-11-28",
  "terms": [
   [
    "快递",
@@ -13876,6 +13876,106 @@
    "诉讼时效",
    "statute of limitations",
    "法律合同"
+  ],
+  [
+   "管辖权异议",
+   "objection to jurisdiction",
+   "法律合同"
+  ],
+  [
+   "和解协议",
+   "settlement agreement",
+   "法律合同"
+  ],
+  [
+   "强制执行",
+   "enforcement",
+   "法律合同"
+  ],
+  [
+   "不可抗力证明",
+   "force majeure certificate",
+   "法律合同"
+  ],
+  [
+   "合规审查",
+   "compliance review",
+   "法律合同"
+  ],
+  [
+   "全面质量管理",
+   "total quality management|TQM",
+   "质量管理"
+  ],
+  [
+   "不合格品",
+   "nonconforming product",
+   "质量管理"
+  ],
+  [
+   "根本原因分析",
+   "root cause analysis|RCA",
+   "质量管理"
+  ],
+  [
+   "AQL抽样",
+   "acceptable quality level|AQL",
+   "质量管理"
+  ],
+  [
+   "校准证书",
+   "calibration certificate",
+   "质量管理"
+  ],
+  [
+   "质量体系认证",
+   "quality system certification",
+   "质量管理"
+  ],
+  [
+   "ISO9001认证",
+   "ISO 9001 certification",
+   "质量管理"
+  ],
+  [
+   "医疗器械注册",
+   "medical device registration",
+   "医疗健康"
+  ],
+  [
+   "不良事件",
+   "adverse event",
+   "医疗健康"
+  ],
+  [
+   "生物等效性",
+   "bioequivalence",
+   "医疗健康"
+  ],
+  [
+   "无菌",
+   "sterile",
+   "医疗健康"
+  ],
+  [
+   "灭菌验证",
+   "sterilization validation",
+   "医疗健康"
+  ],
+  [
+   "医用耗材",
+   "medical consumables",
+   "医疗健康"
+  ],
+  [
+   "辐射灭菌",
+   "radiation sterilization",
+   "医疗健康"
+  ],
+  [
+   "接地电阻",
+   "ground resistance",
+   "电力能源"
   ]
  ],
  "phrases": [
