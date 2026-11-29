@@ -1,6 +1,6 @@
 {
- "version": 2026112801,
- "updatedAt": "2026-11-28",
+ "version": 2026112901,
+ "updatedAt": "2026-11-29",
  "terms": [
   [
    "快递",
@@ -13976,6 +13976,106 @@
    "接地电阻",
    "ground resistance",
    "电力能源"
+  ],
+  [
+   "绝缘电阻",
+   "insulation resistance",
+   "电力能源"
+  ],
+  [
+   "光伏发电",
+   "photovoltaic power generation",
+   "电力能源"
+  ],
+  [
+   "风力发电",
+   "wind power generation",
+   "电力能源"
+  ],
+  [
+   "储能系统",
+   "energy storage system",
+   "电力能源"
+  ],
+  [
+   "监理",
+   "supervision",
+   "建筑工程"
+  ],
+  [
+   "总承包",
+   "general contracting",
+   "建筑工程"
+  ],
+  [
+   "分包",
+   "subcontracting",
+   "建筑工程"
+  ],
+  [
+   "建筑面积",
+   "floor area",
+   "建筑工程"
+  ],
+  [
+   "混凝土标号",
+   "concrete grade",
+   "建筑工程"
+  ],
+  [
+   "冲压车间",
+   "stamping workshop",
+   "汽车制造"
+  ],
+  [
+   "焊接车间",
+   "welding workshop",
+   "汽车制造"
+  ],
+  [
+   "涂装车间",
+   "painting workshop",
+   "汽车制造"
+  ],
+  [
+   "总装车间",
+   "final assembly workshop",
+   "汽车制造"
+  ],
+  [
+   "四轮定位",
+   "wheel alignment",
+   "汽车制造"
+  ],
+  [
+   "发动机排量",
+   "engine displacement",
+   "汽车制造"
+  ],
+  [
+   "分子量",
+   "molecular weight",
+   "化工材料"
+  ],
+  [
+   "腐蚀速率",
+   "corrosion rate",
+   "化工材料"
+  ],
+  [
+   "材料的拉伸强度",
+   "tensile strength",
+   "化工材料"
+  ],
+  [
+   "渠道管理",
+   "channel management",
+   "市场营销"
+  ],
+  [
+   "公关活动",
+   "public relations campaign",
+   "市场营销"
   ]
  ],
  "phrases": [
