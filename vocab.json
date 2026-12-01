@@ -1,6 +1,6 @@
 {
- "version": 2026112901,
- "updatedAt": "2026-11-29",
+ "version": 2026120101,
+ "updatedAt": "2026-12-01",
  "terms": [
   [
    "快递",
@@ -14076,6 +14076,106 @@
    "公关活动",
    "public relations campaign",
    "市场营销"
+  ],
+  [
+   "录用通知书",
+   "offer letter",
+   "人力资源"
+  ],
+  [
+   "住房公积金",
+   "housing provident fund",
+   "人力资源"
+  ],
+  [
+   "培训与发展",
+   "training and development",
+   "人力资源"
+  ],
+  [
+   "劳动争议",
+   "labor dispute",
+   "人力资源"
+  ],
+  [
+   "薪酬体系",
+   "compensation system",
+   "人力资源"
+  ],
+  [
+   "教学评估",
+   "teaching evaluation",
+   "教育培训"
+  ],
+  [
+   "职业资格",
+   "professional qualification",
+   "教育培训"
+  ],
+  [
+   "认证考试",
+   "certification exam",
+   "教育培训"
+  ],
+  [
+   "培训计划",
+   "training plan",
+   "教育培训"
+  ],
+  [
+   "学习目标",
+   "learning objective",
+   "教育培训"
+  ],
+  [
+   "在线学习平台",
+   "online learning platform",
+   "教育培训"
+  ],
+  [
+   "订单履约",
+   "order fulfillment",
+   "电子商务"
+  ],
+  [
+   "支付网关",
+   "payment gateway",
+   "电子商务"
+  ],
+  [
+   "退货政策",
+   "return policy",
+   "电子商务"
+  ],
+  [
+   "客户评价",
+   "customer review",
+   "电子商务"
+  ],
+  [
+   "商品详情页",
+   "product detail page",
+   "电子商务"
+  ],
+  [
+   "库存同步",
+   "inventory synchronization",
+   "电子商务"
+  ],
+  [
+   "电子面单",
+   "electronic waybill",
+   "电子商务"
+  ],
+  [
+   "店铺评分",
+   "store rating",
+   "电子商务"
+  ],
+  [
+   "工作分解结构",
+   "work breakdown structure|WBS",
+   "项目管理"
   ]
  ],
  "phrases": [
