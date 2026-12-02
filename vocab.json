@@ -1,6 +1,6 @@
 {
- "version": 2026120101,
- "updatedAt": "2026-12-01",
+ "version": 2026120201,
+ "updatedAt": "2026-12-02",
  "terms": [
   [
    "快递",
@@ -14176,6 +14176,106 @@
    "工作分解结构",
    "work breakdown structure|WBS",
    "项目管理"
+  ],
+  [
+   "风险登记册",
+   "risk register",
+   "项目管理"
+  ],
+  [
+   "变更请求",
+   "change request",
+   "项目管理"
+  ],
+  [
+   "范围蔓延",
+   "scope creep",
+   "项目管理"
+  ],
+  [
+   "挣值管理",
+   "earned value management|EVM",
+   "项目管理"
+  ],
+  [
+   "谢谢您的合作",
+   "thank you for your cooperation",
+   "高频商务词"
+  ],
+  [
+   "期待与您合作",
+   "look forward to cooperating with you",
+   "高频商务词"
+  ],
+  [
+   "如有任何问题请随时联系",
+   "please feel free to contact us if you have any questions",
+   "高频商务词"
+  ],
+  [
+   "我们会尽快回复",
+   "we will reply as soon as possible",
+   "高频商务词"
+  ],
+  [
+   "供您参考",
+   "for your reference",
+   "高频商务词"
+  ],
+  [
+   "如有疑问请告知",
+   "please let us know if you have any questions",
+   "高频商务词"
+  ],
+  [
+   "感谢您的理解与支持",
+   "thank you for your understanding and support",
+   "高频商务词"
+  ],
+  [
+   "利益冲突",
+   "conflict of interest",
+   "通用商务"
+  ],
+  [
+   "关联交易",
+   "related-party transaction",
+   "通用商务"
+  ],
+  [
+   "重大事项披露",
+   "material disclosure",
+   "通用商务"
+  ],
+  [
+   "合规承诺",
+   "compliance commitment",
+   "通用商务"
+  ],
+  [
+   "反贿赂条款",
+   "anti-bribery clause",
+   "通用商务"
+  ],
+  [
+   "数据保护条款",
+   "data protection clause",
+   "通用商务"
+  ],
+  [
+   "标杆管理",
+   "benchmarking",
+   "通用商务"
+  ],
+  [
+   "业务流程重组",
+   "business process reengineering|BPR",
+   "通用商务"
+  ],
+  [
+   "意向书",
+   "letter of intent|LOI",
+   "通用商务"
   ]
  ],
  "phrases": [
