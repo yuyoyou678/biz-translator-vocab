@@ -1,6 +1,6 @@
 {
- "version": 2026120201,
- "updatedAt": "2026-12-02",
+ "version": 2026120301,
+ "updatedAt": "2026-12-03",
  "terms": [
   [
    "快递",
@@ -14276,6 +14276,106 @@
    "意向书",
    "letter of intent|LOI",
    "通用商务"
+  ],
+  [
+   "卸货港",
+   "port of discharge",
+   "外贸"
+  ],
+  [
+   "投保金额",
+   "insured amount",
+   "外贸"
+  ],
+  [
+   "应收账款周转率",
+   "accounts receivable turnover",
+   "财务金融"
+  ],
+  [
+   "应收账款天数",
+   "days sales outstanding|DSO",
+   "财务金融"
+  ],
+  [
+   "应付账款天数",
+   "days payable outstanding|DPO",
+   "财务金融"
+  ],
+  [
+   "现金周期",
+   "cash conversion cycle",
+   "财务金融"
+  ],
+  [
+   "税盾",
+   "tax shield",
+   "财务金融"
+  ],
+  [
+   "资本结构",
+   "capital structure",
+   "财务金融"
+  ],
+  [
+   "加权平均资本成本",
+   "weighted average cost of capital|WACC",
+   "财务金融"
+  ],
+  [
+   "股权融资",
+   "equity financing",
+   "财务金融"
+  ],
+  [
+   "债权融资",
+   "debt financing",
+   "财务金融"
+  ],
+  [
+   "并购",
+   "merger and acquisition|M&A",
+   "财务金融"
+  ],
+  [
+   "资产剥离",
+   "divestiture",
+   "财务金融"
+  ],
+  [
+   "商誉减值",
+   "goodwill impairment",
+   "财务金融"
+  ],
+  [
+   "或有负债",
+   "contingent liability",
+   "财务金融"
+  ],
+  [
+   "网络安全等级保护",
+   "classified protection of cybersecurity",
+   "网络"
+  ],
+  [
+   "零信任架构",
+   "zero trust architecture",
+   "网络"
+  ],
+  [
+   "数据仓库",
+   "data warehouse",
+   "软件"
+  ],
+  [
+   "数据挖掘",
+   "data mining",
+   "软件"
+  ],
+  [
+   "容器化",
+   "containerization",
+   "软件"
   ]
  ],
  "phrases": [
