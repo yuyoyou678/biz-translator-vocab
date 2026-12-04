@@ -1,6 +1,6 @@
 {
- "version": 2026120301,
- "updatedAt": "2026-12-03",
+ "version": 2026120401,
+ "updatedAt": "2026-12-04",
  "terms": [
   [
    "快递",
@@ -14376,6 +14376,106 @@
    "容器化",
    "containerization",
    "软件"
+  ],
+  [
+   "编排",
+   "orchestration",
+   "软件"
+  ],
+  [
+   "无服务器架构",
+   "serverless architecture",
+   "软件"
+  ],
+  [
+   "配合公差",
+   "fit tolerance",
+   "机械设备"
+  ],
+  [
+   "刀具寿命",
+   "tool life",
+   "机械设备"
+  ],
+  [
+   "润滑系统",
+   "lubrication system",
+   "机械设备"
+  ],
+  [
+   "冷却系统",
+   "cooling system",
+   "机械设备"
+  ],
+  [
+   "监视和测量资源",
+   "monitoring and measuring resources",
+   "质量管理"
+  ],
+  [
+   "计量溯源",
+   "metrological traceability",
+   "质量管理"
+  ],
+  [
+   "机会改进",
+   "opportunity for improvement",
+   "质量管理"
+  ],
+  [
+   "产品审核",
+   "product audit",
+   "质量管理"
+  ],
+  [
+   "防护",
+   "preservation",
+   "质量管理"
+  ],
+  [
+   "合同效力",
+   "validity of contract",
+   "法律合同"
+  ],
+  [
+   "合同备案",
+   "contract filing",
+   "法律合同"
+  ],
+  [
+   "合同转让",
+   "assignment of contract",
+   "法律合同"
+  ],
+  [
+   "债权债务抵销",
+   "set-off",
+   "法律合同"
+  ],
+  [
+   "提存",
+   "deposit/escrow",
+   "法律合同"
+  ],
+  [
+   "不安抗辩权",
+   "right to suspend performance",
+   "法律合同"
+  ],
+  [
+   "先履行抗辩权",
+   "defense of prior performance",
+   "法律合同"
+  ],
+  [
+   "同时履行抗辩权",
+   "defense of simultaneous performance",
+   "法律合同"
+  ],
+  [
+   "代位权",
+   "subrogation right",
+   "法律合同"
   ]
  ],
  "phrases": [
