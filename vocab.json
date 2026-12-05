@@ -1,6 +1,6 @@
 {
- "version": 2026120401,
- "updatedAt": "2026-12-04",
+ "version": 2026120501,
+ "updatedAt": "2026-12-05",
  "terms": [
   [
    "快递",
@@ -14476,6 +14476,106 @@
    "代位权",
    "subrogation right",
    "法律合同"
+  ],
+  [
+   "撤销权",
+   "revocation right",
+   "法律合同"
+  ],
+  [
+   "表见代理",
+   "apparent agency",
+   "法律合同"
+  ],
+  [
+   "无权代理",
+   "unauthorized agency",
+   "法律合同"
+  ],
+  [
+   "善意第三人",
+   "bona fide third party",
+   "法律合同"
+  ],
+  [
+   "意思表示",
+   "expression of intent",
+   "法律合同"
+  ],
+  [
+   "补货周期",
+   "replenishment lead time",
+   "物流供应链"
+  ],
+  [
+   "仓库布局",
+   "warehouse layout",
+   "物流供应链"
+  ],
+  [
+   "拣货效率",
+   "picking efficiency",
+   "物流供应链"
+  ],
+  [
+   "库存准确率",
+   "inventory accuracy",
+   "物流供应链"
+  ],
+  [
+   "货损率",
+   "damage rate",
+   "物流供应链"
+  ],
+  [
+   "订单满足率",
+   "order fill rate",
+   "物流供应链"
+  ],
+  [
+   "消费者行为",
+   "consumer behavior",
+   "市场营销"
+  ],
+  [
+   "购买决策过程",
+   "buying decision process",
+   "市场营销"
+  ],
+  [
+   "品牌形象",
+   "brand image",
+   "市场营销"
+  ],
+  [
+   "品牌忠诚度",
+   "brand loyalty",
+   "市场营销"
+  ],
+  [
+   "市场开发",
+   "market development",
+   "市场营销"
+  ],
+  [
+   "产品开发",
+   "product development",
+   "市场营销"
+  ],
+  [
+   "多元化战略",
+   "diversification strategy",
+   "市场营销"
+  ],
+  [
+   "SWOT分析",
+   "SWOT analysis",
+   "市场营销"
+  ],
+  [
+   "4P营销组合",
+   "4P marketing mix",
+   "市场营销"
   ]
  ],
  "phrases": [
