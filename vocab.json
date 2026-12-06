@@ -1,6 +1,6 @@
 {
- "version": 2026120501,
- "updatedAt": "2026-12-05",
+ "version": 2026120601,
+ "updatedAt": "2026-12-06",
  "terms": [
   [
    "快递",
@@ -14576,6 +14576,106 @@
    "4P营销组合",
    "4P marketing mix",
    "市场营销"
+  ],
+  [
+   "人才招聘",
+   "talent acquisition",
+   "人力资源"
+  ],
+  [
+   "人才盘点",
+   "talent review",
+   "人力资源"
+  ],
+  [
+   "继任计划",
+   "succession planning",
+   "人力资源"
+  ],
+  [
+   "员工敬业度",
+   "employee engagement",
+   "人力资源"
+  ],
+  [
+   "组织发展",
+   "organization development|OD",
+   "人力资源"
+  ],
+  [
+   "工作岗位分析",
+   "job analysis",
+   "人力资源"
+  ],
+  [
+   "薪酬调研",
+   "salary survey",
+   "人力资源"
+  ],
+  [
+   "绩效面谈",
+   "performance interview",
+   "人力资源"
+  ],
+  [
+   "360度评估",
+   "360-degree evaluation",
+   "人力资源"
+  ],
+  [
+   "培训需求分析",
+   "training needs analysis",
+   "人力资源"
+  ],
+  [
+   "员工关系",
+   "employee relations",
+   "人力资源"
+  ],
+  [
+   "劳动合同解除",
+   "termination of labor contract",
+   "人力资源"
+  ],
+  [
+   "竞业补偿",
+   "non-compete compensation",
+   "人力资源"
+  ],
+  [
+   "劳务派遣",
+   "labor dispatch",
+   "人力资源"
+  ],
+  [
+   "工时制度",
+   "working hour system",
+   "人力资源"
+  ],
+  [
+   "技术交底",
+   "technical disclosure",
+   "建筑工程"
+  ],
+  [
+   "隐蔽工程验收",
+   "acceptance of concealed works",
+   "建筑工程"
+  ],
+  [
+   "工程变更",
+   "engineering change",
+   "建筑工程"
+  ],
+  [
+   "工程款支付",
+   "progress payment",
+   "建筑工程"
+  ],
+  [
+   "竣工结算",
+   "final account settlement",
+   "建筑工程"
   ]
  ],
  "phrases": [
