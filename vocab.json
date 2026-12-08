@@ -1,6 +1,6 @@
 {
- "version": 2026120601,
- "updatedAt": "2026-12-06",
+ "version": 2026120801,
+ "updatedAt": "2026-12-08",
  "terms": [
   [
    "快递",
@@ -14676,6 +14676,56 @@
    "竣工结算",
    "final account settlement",
    "建筑工程"
+  ],
+  [
+   "工程质量保证金",
+   "quality retention money",
+   "建筑工程"
+  ],
+  [
+   "建筑工程施工许可证",
+   "building construction permit",
+   "建筑工程"
+  ],
+  [
+   "桩基工程",
+   "pile foundation works",
+   "建筑工程"
+  ],
+  [
+   "基坑支护",
+   "foundation pit support",
+   "建筑工程"
+  ],
+  [
+   "混凝土浇筑",
+   "concrete pouring",
+   "建筑工程"
+  ],
+  [
+   "养护",
+   "curing",
+   "建筑工程"
+  ],
+  [
+   "防水工程",
+   "waterproofing works",
+   "建筑工程"
+  ],
+  [
+   "继电保护装置",
+   "protective relay device",
+   "电力能源"
+  ],
+  [
+   "变电站",
+   "substation",
+   "电力能源"
+  ],
+  [
+   "输电线",
+   "transmission line",
+   "电力能源"
   ]
  ],
  "phrases": [
