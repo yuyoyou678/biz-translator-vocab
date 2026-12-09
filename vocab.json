@@ -1,6 +1,6 @@
 {
- "version": 2026120801,
- "updatedAt": "2026-12-08",
+ "version": 2026120901,
+ "updatedAt": "2026-12-09",
  "terms": [
   [
    "快递",
@@ -14726,6 +14726,56 @@
    "输电线",
    "transmission line",
    "电力能源"
+  ],
+  [
+   "配电系统",
+   "distribution system",
+   "电力能源"
+  ],
+  [
+   "柴油发电机",
+   "diesel generator",
+   "电力能源"
+  ],
+  [
+   "汇流箱",
+   "combiner box",
+   "电力能源"
+  ],
+  [
+   "功率因数校正",
+   "power factor correction|PFC",
+   "电力能源"
+  ],
+  [
+   "整车装配",
+   "vehicle assembly",
+   "汽车制造"
+  ],
+  [
+   "车身制造",
+   "body manufacturing",
+   "汽车制造"
+  ],
+  [
+   "动力总成",
+   "powertrain",
+   "汽车制造"
+  ],
+  [
+   "制动系统",
+   "braking system",
+   "汽车制造"
+  ],
+  [
+   "悬挂系统",
+   "suspension system",
+   "汽车制造"
+  ],
+  [
+   "转向系统",
+   "steering system",
+   "汽车制造"
   ]
  ],
  "phrases": [
