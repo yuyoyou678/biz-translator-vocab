@@ -1,6 +1,6 @@
 {
- "version": 2026121001,
- "updatedAt": "2026-12-10",
+ "version": 2026121101,
+ "updatedAt": "2026-12-11",
  "terms": [
   [
    "快递",
@@ -14826,6 +14826,56 @@
    "环氧树脂",
    "epoxy resin",
    "化工材料"
+  ],
+  [
+   "药品说明书",
+   "package insert",
+   "医疗健康"
+  ],
+  [
+   "适应症和用法用量",
+   "indications and dosage",
+   "医疗健康"
+  ],
+  [
+   "药敏试验",
+   "drug susceptibility test",
+   "医疗健康"
+  ],
+  [
+   "临床试验方案",
+   "clinical trial protocol",
+   "医疗健康"
+  ],
+  [
+   "知情同意书",
+   "informed consent form",
+   "医疗健康"
+  ],
+  [
+   "病例报告表",
+   "case report form|CRF",
+   "医疗健康"
+  ],
+  [
+   "GMP认证",
+   "GMP certification",
+   "医疗健康"
+  ],
+  [
+   "冷链运输",
+   "cold chain transport",
+   "医疗健康"
+  ],
+  [
+   "生物制品",
+   "biological product",
+   "医疗健康"
+  ],
+  [
+   "诊断试剂",
+   "diagnostic reagent",
+   "医疗健康"
   ]
  ],
  "phrases": [
