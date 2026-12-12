@@ -1,6 +1,6 @@
 {
- "version": 2026121101,
- "updatedAt": "2026-12-11",
+ "version": 2026121201,
+ "updatedAt": "2026-12-12",
  "terms": [
   [
    "快递",
@@ -14876,6 +14876,56 @@
    "诊断试剂",
    "diagnostic reagent",
    "医疗健康"
+  ],
+  [
+   "手术室",
+   "operating room",
+   "医疗健康"
+  ],
+  [
+   "消毒供应中心",
+   "central sterile supply department|CSSD",
+   "医疗健康"
+  ],
+  [
+   "废气排放",
+   "exhaust emission",
+   "环境安全"
+  ],
+  [
+   "职业健康安全",
+   "occupational health and safety",
+   "环境安全"
+  ],
+  [
+   "ISO14001认证",
+   "ISO 14001 certification",
+   "环境安全"
+  ],
+  [
+   "环境管理体系",
+   "environmental management system",
+   "环境安全"
+  ],
+  [
+   "事故报告",
+   "incident report",
+   "环境安全"
+  ],
+  [
+   "食品安全标准",
+   "food safety standard",
+   "食品农业"
+  ],
+  [
+   "HACCP认证",
+   "HACCP certification",
+   "食品农业"
+  ],
+  [
+   "营养成分表",
+   "nutrition facts",
+   "食品农业"
   ]
  ],
  "phrases": [
