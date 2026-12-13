@@ -1,6 +1,6 @@
 {
- "version": 2026121201,
- "updatedAt": "2026-12-12",
+ "version": 2026121301,
+ "updatedAt": "2026-12-13",
  "terms": [
   [
    "快递",
@@ -14926,6 +14926,56 @@
    "营养成分表",
    "nutrition facts",
    "食品农业"
+  ],
+  [
+   "农药残留",
+   "pesticide residue",
+   "食品农业"
+  ],
+  [
+   "兽药残留",
+   "veterinary drug residue",
+   "食品农业"
+  ],
+  [
+   "有机认证",
+   "organic certification",
+   "食品农业"
+  ],
+  [
+   "冷链仓储",
+   "cold chain storage",
+   "食品农业"
+  ],
+  [
+   "灌溉系统",
+   "irrigation system",
+   "食品农业"
+  ],
+  [
+   "温室大棚",
+   "greenhouse",
+   "食品农业"
+  ],
+  [
+   "农产品溯源",
+   "agricultural product traceability",
+   "食品农业"
+  ],
+  [
+   "瓦楞纸箱",
+   "corrugated carton",
+   "印刷包装"
+  ],
+  [
+   "再生纸",
+   "recycled paper",
+   "印刷包装"
+  ],
+  [
+   "防潮包装",
+   "moisture-proof packaging",
+   "印刷包装"
   ]
  ],
  "phrases": [
