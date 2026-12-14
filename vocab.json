@@ -1,6 +1,6 @@
 {
- "version": 2026121301,
- "updatedAt": "2026-12-13",
+ "version": 2026121401,
+ "updatedAt": "2026-12-14",
  "terms": [
   [
    "快递",
@@ -14976,6 +14976,56 @@
    "防潮包装",
    "moisture-proof packaging",
    "印刷包装"
+  ],
+  [
+   "水洗",
+   "washing",
+   "纺织服装"
+  ],
+  [
+   "尺码表",
+   "size chart",
+   "纺织服装"
+  ],
+  [
+   "安防系统",
+   "security system",
+   "军事安防"
+  ],
+  [
+   "视频监控",
+   "video surveillance",
+   "军事安防"
+  ],
+  [
+   "门禁系统",
+   "access control system",
+   "军事安防"
+  ],
+  [
+   "入侵报警",
+   "intrusion alarm",
+   "军事安防"
+  ],
+  [
+   "值班",
+   "duty shift",
+   "军事安防"
+  ],
+  [
+   "应急响应",
+   "emergency response",
+   "军事安防"
+  ],
+  [
+   "疏散通道",
+   "evacuation route",
+   "军事安防"
+  ],
+  [
+   "实时渲染",
+   "real-time rendering",
+   "游戏娱乐"
   ]
  ],
  "phrases": [
