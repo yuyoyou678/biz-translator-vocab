@@ -1,6 +1,6 @@
 {
- "version": 2026121401,
- "updatedAt": "2026-12-14",
+ "version": 2026121501,
+ "updatedAt": "2026-12-15",
  "terms": [
   [
    "快递",
@@ -15026,6 +15026,56 @@
    "实时渲染",
    "real-time rendering",
    "游戏娱乐"
+  ],
+  [
+   "用户留存率",
+   "user retention rate",
+   "游戏娱乐"
+  ],
+  [
+   "日活跃用户",
+   "daily active users|DAU",
+   "游戏娱乐"
+  ],
+  [
+   "月活跃用户",
+   "monthly active users|MAU",
+   "游戏娱乐"
+  ],
+  [
+   "游戏本地化",
+   "game localization",
+   "游戏娱乐"
+  ],
+  [
+   "反作弊系统",
+   "anti-cheat system",
+   "游戏娱乐"
+  ],
+  [
+   "服务器架构",
+   "server architecture",
+   "游戏娱乐"
+  ],
+  [
+   "内容审核",
+   "content moderation",
+   "游戏娱乐"
+  ],
+  [
+   "文献综述",
+   "literature review",
+   "学术研究"
+  ],
+  [
+   "研究方法",
+   "research methodology",
+   "学术研究"
+  ],
+  [
+   "数据采集",
+   "data collection",
+   "学术研究"
   ]
  ],
  "phrases": [
