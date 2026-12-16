@@ -1,6 +1,6 @@
 {
- "version": 2026121501,
- "updatedAt": "2026-12-15",
+ "version": 2026121601,
+ "updatedAt": "2026-12-16",
  "terms": [
   [
    "快递",
@@ -15075,6 +15075,31 @@
   [
    "数据采集",
    "data collection",
+   "学术研究"
+  ],
+  [
+   "统计分析",
+   "statistical analysis",
+   "学术研究"
+  ],
+  [
+   "学术引用",
+   "academic citation",
+   "学术研究"
+  ],
+  [
+   "实验设计",
+   "experimental design",
+   "学术研究"
+  ],
+  [
+   "假设检验",
+   "hypothesis testing",
+   "学术研究"
+  ],
+  [
+   "问卷调查",
+   "questionnaire survey",
    "学术研究"
   ]
  ],
