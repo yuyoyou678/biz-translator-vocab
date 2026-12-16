@@ -1,5 +1,5 @@
 {
- "version": 2026121601,
+ "version": 2026121602,
  "updatedAt": "2026-12-16",
  "terms": [
   [
@@ -15101,6 +15101,31 @@
    "问卷调查",
    "questionnaire survey",
    "学术研究"
+  ],
+  [
+   "研究伦理",
+   "research ethics",
+   "学术研究"
+  ],
+  [
+   "保密条款",
+   "confidentiality clause",
+   "合同法律"
+  ],
+  [
+   "合同生效",
+   "effective date of contract",
+   "合同法律"
+  ],
+  [
+   "通知条款",
+   "notices clause",
+   "合同法律"
+  ],
+  [
+   "完整协议",
+   "entire agreement",
+   "合同法律"
   ]
  ],
  "phrases": [
