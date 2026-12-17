@@ -1,6 +1,6 @@
 {
- "version": 2026121602,
- "updatedAt": "2026-12-16",
+ "version": 2026121701,
+ "updatedAt": "2026-12-17",
  "terms": [
   [
    "快递",
@@ -15125,6 +15125,31 @@
   [
    "完整协议",
    "entire agreement",
+   "合同法律"
+  ],
+  [
+   "可分割性",
+   "severability",
+   "合同法律"
+  ],
+  [
+   "权利保留",
+   "no waiver",
+   "合同法律"
+  ],
+  [
+   "履约保证",
+   "performance guarantee",
+   "合同法律"
+  ],
+  [
+   "许可使用",
+   "licensed use",
+   "合同法律"
+  ],
+  [
+   "禁止招揽",
+   "non-solicitation",
    "合同法律"
   ]
  ],
