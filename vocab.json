@@ -1,6 +1,6 @@
 {
- "version": 2026121801,
- "updatedAt": "2026-12-18",
+ "version": 2026121901,
+ "updatedAt": "2026-12-19",
  "terms": [
   [
    "快递",
@@ -15176,6 +15176,31 @@
    "继电器",
    "relay",
    "电气电子"
+  ],
+  [
+   "整流器",
+   "rectifier",
+   "电气电子"
+  ],
+  [
+   "控制器",
+   "controller",
+   "电气电子"
+  ],
+  [
+   "显示屏",
+   "display screen",
+   "电气电子"
+  ],
+  [
+   "静电防护",
+   "ESD protection",
+   "电气电子"
+  ],
+  [
+   "开源协议",
+   "open source license",
+   "软件网络"
   ]
  ],
  "phrases": [
