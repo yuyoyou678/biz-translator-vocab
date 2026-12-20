@@ -1,6 +1,6 @@
 {
- "version": 2026121901,
- "updatedAt": "2026-12-19",
+ "version": 2026122001,
+ "updatedAt": "2026-12-20",
  "terms": [
   [
    "快递",
@@ -15201,6 +15201,31 @@
    "开源协议",
    "open source license",
    "软件网络"
+  ],
+  [
+   "系统架构",
+   "system architecture",
+   "软件网络"
+  ],
+  [
+   "日志审计",
+   "log audit",
+   "软件网络"
+  ],
+  [
+   "漏洞修复",
+   "vulnerability patching",
+   "软件网络"
+  ],
+  [
+   "计量器具",
+   "measuring instrument",
+   "质量认证"
+  ],
+  [
+   "拣货",
+   "order picking",
+   "物流仓储"
   ]
  ],
  "phrases": [
