@@ -1,6 +1,6 @@
 {
- "version": 2026122001,
- "updatedAt": "2026-12-20",
+ "version": 2026122101,
+ "updatedAt": "2026-12-21",
  "terms": [
   [
    "快递",
@@ -15226,6 +15226,31 @@
    "拣货",
    "order picking",
    "物流仓储"
+  ],
+  [
+   "备货",
+   "stock preparation",
+   "物流仓储"
+  ],
+  [
+   "装柜",
+   "container loading",
+   "物流仓储"
+  ],
+  [
+   "仓储费",
+   "storage fee",
+   "物流仓储"
+  ],
+  [
+   "运单号",
+   "waybill number",
+   "物流仓储"
+  ],
+  [
+   "成本核算",
+   "cost accounting",
+   "财务税务"
   ]
  ],
  "phrases": [
