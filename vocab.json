@@ -1,6 +1,6 @@
 {
- "version": 2026122201,
- "updatedAt": "2026-12-22",
+ "version": 2026122301,
+ "updatedAt": "2026-12-23",
  "terms": [
   [
    "快递",
@@ -15275,6 +15275,11 @@
   [
    "进度跟踪",
    "progress tracking",
+   "项目管理"
+  ],
+  [
+   "资源分配",
+   "resource allocation",
    "项目管理"
   ]
  ],
