@@ -1,6 +1,6 @@
 {
- "version": 2026122401,
- "updatedAt": "2026-12-24",
+ "version": 2026122501,
+ "updatedAt": "2026-12-25",
  "terms": [
   [
    "快递",
@@ -15285,6 +15285,11 @@
   [
    "目标客户",
    "target customer",
+   "市场营销"
+  ],
+  [
+   "客户细分",
+   "customer segmentation",
    "市场营销"
   ]
  ],
