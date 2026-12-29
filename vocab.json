@@ -1,5 +1,5 @@
 {
- "version": 2026122901,
+ "version": 2026122902,
  "updatedAt": "2026-12-29",
  "terms": [
   [
@@ -15306,6 +15306,11 @@
    "销售线索",
    "sales lead",
    "市场营销"
+  ],
+  [
+   "工单",
+   "service ticket",
+   "客户服务"
   ]
  ],
  "phrases": [
