@@ -1,6 +1,6 @@
 {
- "version": 2026122902,
- "updatedAt": "2026-12-29",
+ "version": 2026123001,
+ "updatedAt": "2026-12-30",
  "terms": [
   [
    "快递",
@@ -15310,6 +15310,11 @@
   [
    "工单",
    "service ticket",
+   "客户服务"
+  ],
+  [
+   "满意度调查",
+   "satisfaction survey",
    "客户服务"
   ]
  ],
