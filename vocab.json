@@ -1,6 +1,6 @@
 {
- "version": 2026123101,
- "updatedAt": "2026-12-31",
+ "version": 2027010101,
+ "updatedAt": "2027-01-01",
  "terms": [
   [
    "快递",
@@ -15320,6 +15320,11 @@
   [
    "客户回访",
    "customer follow-up",
+   "客户服务"
+  ],
+  [
+   "技术支持",
+   "technical support",
    "客户服务"
   ]
  ],
